@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T17:52:33.203848+00:00",
-  "generated_display": "Nov 29, 2026 17:52 UTC",
-  "deal_count": 37,
+  "generated_at": "2026-11-30T00:18:04.527134+00:00",
+  "generated_display": "Nov 30, 2026 00:18 UTC",
+  "deal_count": 36,
   "source_errors": [],
   "deals": [
     {
@@ -614,23 +614,6 @@
       "posted_display": "Nov 17, 2026",
       "source": "Secret Flying Vancouver",
       "url": "https://www.secretflying.com/posts/vancouver-canada-to-reykjavik-iceland-for-only-451-cad-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "0f30b67033e2e6062835",
-      "airport": "YEG",
-      "region": "Mexico",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Edmonton, Canada to Cancun, Mexico for only $345 CAD roundtrip",
-      "title": "Non-stop from Edmonton, Canada to Cancun, Mexico for only $345 CAD roundtrip",
-      "price": 345,
-      "currency": "CAD",
-      "price_display": "$345 CAD",
-      "posted_at": "2026-11-15T18:36:43+00:00",
-      "posted_display": "Nov 15, 2026",
-      "source": "Secret Flying Canada",
-      "url": "https://www.secretflying.com/posts/edmonton-canada-cancun-mexico-396-cad-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
     }
   ]
