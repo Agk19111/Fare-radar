@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T11:55:31.328998+00:00",
-  "generated_display": "Dec 06, 2026 11:55 UTC",
-  "deal_count": 39,
+  "generated_at": "2026-12-06T20:32:02.744845+00:00",
+  "generated_display": "Dec 06, 2026 20:32 UTC",
+  "deal_count": 36,
   "source_errors": [],
   "deals": [
     {
@@ -615,57 +615,6 @@
       "source": "YYC Deals",
       "url": "https://yycdeals.com/calgary-to-london-and-then-dublin-to-calgary-603-roundtrip",
       "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
-    },
-    {
-      "id": "4b74bfc46671e77da1ed",
-      "airport": "YEG",
-      "region": "Mexico",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Edmonton, Canada to Puerto Vallarta, Mexico for only $349 CAD roundtrip",
-      "title": "Non-stop from Edmonton, Canada to Puerto Vallarta, Mexico for only $349 CAD roundtrip",
-      "price": 349,
-      "currency": "CAD",
-      "price_display": "$349 CAD",
-      "posted_at": "2026-11-22T19:01:01+00:00",
-      "posted_display": "Nov 22, 2026",
-      "source": "Secret Flying Canada",
-      "url": "https://www.secretflying.com/posts/non-stop-edmonton-canada-puerto-vallarta-mexico-384-cad-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "1e93ecc6e4fda7e616a1",
-      "airport": "YYZ",
-      "region": "Mexico",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Toronto, Canada to Montego Bay, Jamaica for only $324 CAD roundtrip",
-      "title": "Non-stop from Toronto, Canada to Montego Bay, Jamaica for only $324 CAD roundtrip",
-      "price": 324,
-      "currency": "CAD",
-      "price_display": "$324 CAD",
-      "posted_at": "2026-11-22T17:54:30+00:00",
-      "posted_display": "Nov 22, 2026",
-      "source": "Secret Flying Canada",
-      "url": "https://www.secretflying.com/posts/toronto-canada-to-montego-bay-jamaica-for-only-252-cad-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "97d396188f8b10ca0ac6",
-      "airport": "YYC",
-      "region": "Mexico",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Calgary, Canada to Cancun, Mexico for only $363 CAD roundtrip",
-      "title": "Non-stop from Calgary, Canada to Cancun, Mexico for only $363 CAD roundtrip",
-      "price": 363,
-      "currency": "CAD",
-      "price_display": "$363 CAD",
-      "posted_at": "2026-11-22T14:17:55+00:00",
-      "posted_display": "Nov 22, 2026",
-      "source": "Secret Flying Canada",
-      "url": "https://www.secretflying.com/posts/calgary-canada-to-cancun-mexico-for-only-360-cad-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
     }
   ]
 }
