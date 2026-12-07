@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T20:32:02.744845+00:00",
-  "generated_display": "Dec 06, 2026 20:32 UTC",
-  "deal_count": 36,
+  "generated_at": "2026-12-07T02:33:57.872367+00:00",
+  "generated_display": "Dec 07, 2026 02:33 UTC",
+  "deal_count": 35,
   "source_errors": [],
   "deals": [
     {
@@ -598,23 +598,6 @@
       "source": "Secret Flying Seattle",
       "url": "https://www.secretflying.com/posts/seattle-copenhagen-denmark-429-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "ef3671efbc7ac32b9525",
-      "airport": "YYC",
-      "region": "Europe",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 21 October Calgary to London, and then Dublin to Calgary - $603 CAD roundtrip including taxes [Nonstop Flights]",
-      "title": "2026 21 October Calgary to London, and then Dublin to Calgary - $603 CAD roundtrip including taxes [Nonstop Flights]",
-      "price": 603,
-      "currency": "CAD",
-      "price_display": "$603 CAD",
-      "posted_at": "2026-11-23T00:00:00+00:00",
-      "posted_display": "Nov 23, 2026",
-      "source": "YYC Deals",
-      "url": "https://yycdeals.com/calgary-to-london-and-then-dublin-to-calgary-603-roundtrip",
-      "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
     }
   ]
 }
