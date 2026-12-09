@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:28:35.522222+00:00",
-  "generated_display": "Dec 08, 2026 18:28 UTC",
+  "generated_at": "2026-12-09T05:46:43.062595+00:00",
+  "generated_display": "Dec 09, 2026 05:46 UTC",
   "deal_count": 36,
   "source_errors": [],
   "deals": [
@@ -10,8 +10,8 @@
       "region": "Europe",
       "kind": "cash",
       "error_fare": false,
-      "route": "2026 29 November Vancouver (and other cities in B.C.) to Paris, France - $511 to $614 CAD roundtrip including taxes",
-      "title": "2026 29 November Vancouver (and other cities in B.C.) to Paris, France - $511 to $614 CAD roundtrip including taxes",
+      "route": "2026 7 December Vancouver (and other cities in B.C.) to Paris, France - $511 to $614 CAD roundtrip including taxes",
+      "title": "2026 7 December Vancouver (and other cities in B.C.) to Paris, France - $511 to $614 CAD roundtrip including taxes",
       "price": 511,
       "currency": "CAD",
       "price_display": "$511–$614 CAD",
@@ -224,6 +224,23 @@
       "source": "YVR Deals",
       "url": "https://yvrdeals.com/vancouver-to-paris-rome-berlin-511-to-675-roundtrip",
       "note": "Travel availability: January, February, March, April 2027 (varies by destination). Confirm live inventory before paying."
+    },
+    {
+      "id": "ce32368ac5f94414d31c",
+      "airport": "YVR",
+      "region": "Europe",
+      "kind": "cash",
+      "error_fare": false,
+      "route": "2026 1 December Vancouver to Cork, Ireland - $705 CAD roundtrip including taxes",
+      "title": "2026 1 December Vancouver to Cork, Ireland - $705 CAD roundtrip including taxes",
+      "price": 705,
+      "currency": "CAD",
+      "price_display": "$705 CAD",
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "posted_display": "Dec 08, 2026",
+      "source": "YVR Deals",
+      "url": "https://yvrdeals.com/vancouver-to-cork-ireland-705-roundtrip",
+      "note": "Travel availability: February, March, April 2027. Confirm live inventory before paying."
     },
     {
       "id": "17ae55c091d26f9cddea",
@@ -598,23 +615,6 @@
       "source": "YYC Deals",
       "url": "https://yycdeals.com/calgary-to-paris-and-barcelona-to-calgary-615-roundtrip",
       "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
-    },
-    {
-      "id": "29d5ca0ccf27c4cdfe62",
-      "airport": "YYJ",
-      "region": "Asia",
-      "kind": "business",
-      "error_fare": false,
-      "route": "2026 22 September Vancouver or Victoria to Japan, South Korea, or SE Asia in Business Class - $2388 to $2788 CAD roundtrip including taxes",
-      "title": "2026 22 September Vancouver or Victoria to Japan, South Korea, or SE Asia in Business Class - $2388 to $2788 CAD roundtrip including taxes",
-      "price": 2388,
-      "currency": "CAD",
-      "price_display": "$2,388–$2,788 CAD",
-      "posted_at": "2026-11-25T00:00:00+00:00",
-      "posted_display": "Nov 25, 2026",
-      "source": "YVR Deals",
-      "url": "https://yvrdeals.com/vancouver-to-tokyo-japan-business-class-2388-roundtrip",
-      "note": "Travel availability: September, November, December 2026 April, May, June, July, August 2027. Confirm live inventory before paying."
     }
   ]
 }
