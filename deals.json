@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:38:54.159484+00:00",
-  "generated_display": "Dec 10, 2026 09:38 UTC",
-  "deal_count": 37,
+  "generated_at": "2026-12-11T05:54:39.254921+00:00",
+  "generated_display": "Dec 11, 2026 05:54 UTC",
+  "deal_count": 35,
   "source_errors": [],
   "deals": [
     {
@@ -241,6 +241,23 @@
       "source": "YVR Deals",
       "url": "https://yvrdeals.com/vancouver-to-beijing-china-792-roundtrip",
       "note": "Travel availability: January, February, April, May, September, October 2027. Confirm live inventory before paying."
+    },
+    {
+      "id": "8e04a8675da7c4737dbf",
+      "airport": "YYC",
+      "region": "Europe",
+      "kind": "cash",
+      "error_fare": false,
+      "route": "2026 29 November Calgary to London, and then Barcelona to Calgary - $619 CAD roundtrip including taxes [Nonstop Flights]",
+      "title": "2026 29 November Calgary to London, and then Barcelona to Calgary - $619 CAD roundtrip including taxes [Nonstop Flights]",
+      "price": 619,
+      "currency": "CAD",
+      "price_display": "$619 CAD",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "posted_display": "Dec 10, 2026",
+      "source": "YYC Deals",
+      "url": "https://yycdeals.com/calgary-to-london-barcelona-to-calgary-619-roundtrip",
+      "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
     },
     {
       "id": "b47743e8a737940ae522",
@@ -581,57 +598,6 @@
       "source": "Secret Flying Vancouver",
       "url": "https://www.secretflying.com/posts/western-canada-to-reykjavik-iceland-from-only-539-cad-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "dc5584b61852743f8e5a",
-      "airport": "YVR",
-      "region": "Asia",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 13 October Vancouver to Thailand, Vietnam, or The Philippines - $674 roundtrip including taxes",
-      "title": "2026 13 October Vancouver to Thailand, Vietnam, or The Philippines - $674 roundtrip including taxes",
-      "price": 674,
-      "currency": "CAD",
-      "price_display": "$674 CAD",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "posted_display": "Nov 27, 2026",
-      "source": "YVR Deals",
-      "url": "https://yvrdeals.com/vancouver-to-bangkok-thailand-674-roundtrip",
-      "note": "Travel availability: August, September, November, December 2026 January, February, March 2027. Confirm live inventory before paying."
-    },
-    {
-      "id": "8e04a8675da7c4737dbf",
-      "airport": "YYC",
-      "region": "Europe",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 21 October Calgary to London, and then Barcelona to Calgary - $619 CAD roundtrip including taxes [Nonstop Flights]",
-      "title": "2026 21 October Calgary to London, and then Barcelona to Calgary - $619 CAD roundtrip including taxes [Nonstop Flights]",
-      "price": 619,
-      "currency": "CAD",
-      "price_display": "$619 CAD",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "posted_display": "Nov 27, 2026",
-      "source": "YYC Deals",
-      "url": "https://yycdeals.com/calgary-to-london-barcelona-to-calgary-619-roundtrip",
-      "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
-    },
-    {
-      "id": "53de8036bfa5fc2a07e7",
-      "airport": "YVR",
-      "region": "Mexico",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 11 October Vancouver to Leon, Mexico - $472 CAD roundtrip including taxes [Nonstop Flights]",
-      "title": "2026 11 October Vancouver to Leon, Mexico - $472 CAD roundtrip including taxes [Nonstop Flights]",
-      "price": 472,
-      "currency": "CAD",
-      "price_display": "$472 CAD",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "posted_display": "Nov 27, 2026",
-      "source": "YVR Deals",
-      "url": "https://yvrdeals.com/vancouver-to-leon-mexico-472-roundtrip",
-      "note": "Travel availability: October, November, December 2026. Confirm live inventory before paying."
     }
   ]
 }
