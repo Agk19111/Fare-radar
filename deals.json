@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-15T12:01:00.840821+00:00",
-  "generated_display": "Dec 15, 2026 12:01 UTC",
-  "deal_count": 32,
+  "generated_at": "2026-12-16T05:58:29.709465+00:00",
+  "generated_display": "Dec 16, 2026 05:58 UTC",
+  "deal_count": 31,
   "source_errors": [],
   "deals": [
+    {
+      "id": "d156190a61f2ca58314e",
+      "airport": "SEA",
+      "region": "USA",
+      "kind": "cash",
+      "error_fare": false,
+      "route": "Non-stop from Seattle to Oakland, California (& vice versa) for only $85 roundtrip",
+      "title": "Non-stop from Seattle to Oakland, California (& vice versa) for only $85 roundtrip",
+      "price": 85,
+      "currency": "USD",
+      "price_display": "$85 USD",
+      "posted_at": "2026-12-15T18:59:02+00:00",
+      "posted_display": "Dec 15, 2026",
+      "source": "Secret Flying Seattle",
+      "url": "https://www.secretflying.com/posts/seattle-to-oakland-california-vice-versa-for-only-96-roundtrip/",
+      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
+    },
     {
       "id": "4b762241792aaffb7c53",
       "airport": "SEA",
@@ -512,40 +529,6 @@
       "posted_display": "Dec 02, 2026",
       "source": "Secret Flying Vancouver",
       "url": "https://www.secretflying.com/posts/vancouver-canada-to-buffalo-usa-for-only-388-cad-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "38c9fe9cb7527380af3e",
-      "airport": "SEA",
-      "region": "USA",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Boston to Seattle (& vice versa) for only $214 roundtrip",
-      "title": "Non-stop from Boston to Seattle (& vice versa) for only $214 roundtrip",
-      "price": 214,
-      "currency": "USD",
-      "price_display": "$214 USD",
-      "posted_at": "2026-12-01T22:08:01+00:00",
-      "posted_display": "Dec 01, 2026",
-      "source": "Secret Flying Seattle",
-      "url": "https://www.secretflying.com/posts/boston-seattle-vice-versa-196-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "e9b59f6408e232624c41",
-      "airport": "SEA",
-      "region": "USA",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Seattle to Denver, Colorado (& vice versa) for only $137 roundtrip",
-      "title": "Non-stop from Seattle to Denver, Colorado (& vice versa) for only $137 roundtrip",
-      "price": 137,
-      "currency": "USD",
-      "price_display": "$137 USD",
-      "posted_at": "2026-12-01T13:21:02+00:00",
-      "posted_display": "Dec 01, 2026",
-      "source": "Secret Flying Seattle",
-      "url": "https://www.secretflying.com/posts/seattle-denver-vice-versa-86-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
     }
   ]
