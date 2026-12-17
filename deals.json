@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T13:06:52.520422+00:00",
-  "generated_display": "Dec 17, 2026 13:06 UTC",
-  "deal_count": 29,
+  "generated_at": "2026-12-17T19:46:07.180643+00:00",
+  "generated_display": "Dec 17, 2026 19:46 UTC",
+  "deal_count": 28,
   "source_errors": [],
   "deals": [
     {
@@ -478,23 +478,6 @@
       "posted_display": "Dec 05, 2026",
       "source": "Secret Flying Seattle",
       "url": "https://www.secretflying.com/posts/seattle-to-oslo-norway-for-only-474-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "5779c4fc9c434ba628e7",
-      "airport": "SEA",
-      "region": "Europe",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Seattle to Dublin, Ireland for only $398 roundtrip",
-      "title": "Seattle to Dublin, Ireland for only $398 roundtrip",
-      "price": 398,
-      "currency": "USD",
-      "price_display": "$398 USD",
-      "posted_at": "2026-12-03T17:02:01+00:00",
-      "posted_display": "Dec 03, 2026",
-      "source": "Secret Flying Seattle",
-      "url": "https://www.secretflying.com/posts/seattle-dublin-ireland-390-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
     }
   ]
