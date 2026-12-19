@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T12:09:20.786525+00:00",
-  "generated_display": "Dec 19, 2026 12:09 UTC",
-  "deal_count": 28,
+  "generated_at": "2026-12-19T17:06:28.276764+00:00",
+  "generated_display": "Dec 19, 2026 17:06 UTC",
+  "deal_count": 29,
   "source_errors": [],
   "deals": [
     {
@@ -241,6 +241,23 @@
       "source": "YYC Deals",
       "url": "https://yycdeals.com/calgary-to-london-barcelona-to-calgary-619-roundtrip",
       "note": "Travel availability: April, May 2027. Confirm live inventory before paying."
+    },
+    {
+      "id": "ab31ad2827e6e404c3e7",
+      "airport": "YVR",
+      "region": "Europe",
+      "kind": "cash",
+      "error_fare": false,
+      "route": "2026 5 December Vancouver to Lisbon, Portugal - $719 CAD roundtrip including taxes",
+      "title": "2026 5 December Vancouver to Lisbon, Portugal - $719 CAD roundtrip including taxes",
+      "price": 719,
+      "currency": "CAD",
+      "price_display": "$719 CAD",
+      "posted_at": "2026-12-19T00:00:00+00:00",
+      "posted_display": "Dec 19, 2026",
+      "source": "YVR Deals",
+      "url": "https://yvrdeals.com/vancouver-to-lisbon-portugal-719-roundtrip",
+      "note": "Travel availability: February, March, April, May, June 2027. Confirm live inventory before paying."
     },
     {
       "id": "c77a06acf6e02a72eeb7",
