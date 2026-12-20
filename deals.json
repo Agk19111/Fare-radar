@@ -1,12 +1,8 @@
 {
-  "generated_at": "2026-12-20T12:22:48.913354+00:00",
-  "generated_display": "Dec 20, 2026 12:22 UTC",
+  "generated_at": "2026-12-20T19:21:10.909174+00:00",
+  "generated_display": "Dec 20, 2026 19:21 UTC",
   "deal_count": 29,
-  "source_errors": [
-    "Secret Flying Canada: HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=35)",
-    "Secret Flying Vancouver: 522 Server Error: <none> for url: https://www.secretflying.com/cheap-flights-from/Vancouver/",
-    "Secret Flying Seattle: HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=35)"
-  ],
+  "source_errors": [],
   "deals": [
     {
       "id": "6a7bc2a2f8ec29efd512",
