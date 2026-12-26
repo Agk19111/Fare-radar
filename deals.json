@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T18:44:24.979011+00:00",
-  "generated_display": "Dec 25, 2026 18:44 UTC",
-  "deal_count": 34,
+  "generated_at": "2026-12-26T01:12:09.395970+00:00",
+  "generated_display": "Dec 26, 2026 01:12 UTC",
+  "deal_count": 33,
   "source_errors": [],
   "deals": [
     {
@@ -564,23 +564,6 @@
       "source": "Secret Flying Seattle",
       "url": "https://www.secretflying.com/posts/seattle-sweden-norway-423-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "161ce9e4f0bf92820983",
-      "airport": "YYC",
-      "region": "Europe",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 4 November Calgary to London, and then Rome to Calgary - $647 CAD roundtrip including taxes [Nonstop Flights]",
-      "title": "2026 4 November Calgary to London, and then Rome to Calgary - $647 CAD roundtrip including taxes [Nonstop Flights]",
-      "price": 647,
-      "currency": "CAD",
-      "price_display": "$647 CAD",
-      "posted_at": "2026-12-12T00:00:00+00:00",
-      "posted_display": "Dec 12, 2026",
-      "source": "YYC Deals",
-      "url": "https://yycdeals.com/calgary-to-london-and-then-rome-to-calgary-647-roundtrip",
-      "note": "Travel availability: March, April 2027. Confirm live inventory before paying."
     }
   ]
 }
