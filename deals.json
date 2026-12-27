@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-27T05:46:08.433307+00:00",
-  "generated_display": "Dec 27, 2026 05:46 UTC",
+  "generated_at": "2026-12-27T13:18:07.014444+00:00",
+  "generated_display": "Dec 27, 2026 13:18 UTC",
   "deal_count": 36,
-  "source_errors": [],
+  "source_errors": [
+    "YVR Deals: 403 Client Error: Forbidden for url: https://yvrdeals.com/",
+    "YYC Deals: 403 Client Error: Forbidden for url: https://www.yycdeals.com/",
+    "YYZ Deals: 403 Client Error: Forbidden for url: https://www.yyzdeals.com/"
+  ],
   "deals": [
     {
       "id": "4bb6ecee2139b606e004",
