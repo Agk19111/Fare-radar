@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T17:16:18.643409+00:00",
-  "generated_display": "Dec 29, 2026 17:16 UTC",
-  "deal_count": 36,
+  "generated_at": "2026-12-29T23:39:35.373662+00:00",
+  "generated_display": "Dec 29, 2026 23:39 UTC",
+  "deal_count": 35,
   "source_errors": [],
   "deals": [
     {
@@ -597,23 +597,6 @@
       "posted_display": "Dec 16, 2026",
       "source": "Secret Flying Seattle",
       "url": "https://www.secretflying.com/posts/seattle-to-charleston-south-carolina-vice-versa-for-only-220-roundtrip/",
-      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
-    },
-    {
-      "id": "d156190a61f2ca58314e",
-      "airport": "SEA",
-      "region": "USA",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "Non-stop from Seattle to Oakland, California (& vice versa) for only $85 roundtrip",
-      "title": "Non-stop from Seattle to Oakland, California (& vice versa) for only $85 roundtrip",
-      "price": 85,
-      "currency": "USD",
-      "price_display": "$85 USD",
-      "posted_at": "2026-12-15T18:59:02+00:00",
-      "posted_display": "Dec 15, 2026",
-      "source": "Secret Flying Seattle",
-      "url": "https://www.secretflying.com/posts/seattle-to-oakland-california-vice-versa-for-only-96-roundtrip/",
       "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
     }
   ]
