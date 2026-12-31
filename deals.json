@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-30T23:38:40.898885+00:00",
-  "generated_display": "Dec 30, 2026 23:38 UTC",
-  "deal_count": 35,
+  "generated_at": "2026-12-31T06:22:27.739183+00:00",
+  "generated_display": "Dec 31, 2026 06:22 UTC",
+  "deal_count": 36,
   "source_errors": [],
   "deals": [
+    {
+      "id": "10671afc460a0ba5b06d",
+      "airport": "SEA",
+      "region": "USA",
+      "kind": "cash",
+      "error_fare": false,
+      "route": "Seattle to Charleston, South Carolina (& vice versa) for only $179 roundtrip",
+      "title": "Seattle to Charleston, South Carolina (& vice versa) for only $179 roundtrip",
+      "price": 179,
+      "currency": "USD",
+      "price_display": "$179 USD",
+      "posted_at": "2026-12-31T03:56:02+00:00",
+      "posted_display": "Dec 31, 2026",
+      "source": "Secret Flying Seattle",
+      "url": "https://www.secretflying.com/posts/seattle-to-charleston-south-carolina-vice-versa-for-only-220-roundtrip/",
+      "note": "Published fare lead. Confirm dates, baggage and final price on the airline checkout."
+    },
     {
       "id": "fa0f5d970f0ede589865",
       "airport": "SEA",
