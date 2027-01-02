@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T23:38:30.373461+00:00",
-  "generated_display": "Jan 01, 2027 23:38 UTC",
-  "deal_count": 33,
+  "generated_at": "2027-01-02T06:17:14.098320+00:00",
+  "generated_display": "Jan 02, 2027 06:17 UTC",
+  "deal_count": 32,
   "source_errors": [],
   "deals": [
     {
@@ -547,23 +547,6 @@
       "source": "YVR Deals",
       "url": "https://yvrdeals.com/vancouver-to-paris-rome-berlin-511-to-675-roundtrip",
       "note": "Travel availability: January, February, March, April 2027 (varies by destination). Confirm live inventory before paying."
-    },
-    {
-      "id": "35431739c6f4e8a9a9f6",
-      "airport": "YVR",
-      "region": "Europe",
-      "kind": "cash",
-      "error_fare": false,
-      "route": "2026 8 November Vancouver to London, UK - $246 CAD including taxes [One Way]",
-      "title": "2026 8 November Vancouver to London, UK - $246 CAD including taxes [One Way]",
-      "price": 246,
-      "currency": "CAD",
-      "price_display": "$246 CAD",
-      "posted_at": "2026-12-19T00:00:00+00:00",
-      "posted_display": "Dec 19, 2026",
-      "source": "YVR Deals",
-      "url": "https://yvrdeals.com/vancouver-to-london-uk-246-one-way",
-      "note": "Travel availability: January, February 2027. Confirm live inventory before paying."
     }
   ]
 }
